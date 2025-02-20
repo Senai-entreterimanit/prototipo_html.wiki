@@ -1,0 +1,1 @@
+Todos os direitos reservados - copyright © 2025 - Projeto em desenvolvimento
